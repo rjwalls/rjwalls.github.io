@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <title>{{ page.title }} | {{ site.name }}</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="robots" content="noindex, nofollow, noarchive">
+    <meta name="googlebot" content="noindex, nofollow, noarchive">
+    <meta name="referrer" content="strict-origin-when-cross-origin">
+    <link href="{{ site.base }}/css/bootstrap.min.css" rel="stylesheet">
+    <link href="{{ site.base }}/css/group.css" rel="stylesheet">
+    <link href="{{ site.base }}/css/styles.css" rel="stylesheet">
+    <link href="{{ site.base }}/css/unlisted-project.css" rel="stylesheet">
+  </head>
+  <body class="project-document">
+    <div class="project-shell">
+      <header class="project-masthead">
+        <div>
+          <div class="project-owner">Robert J. Walls</div>
+          <div class="project-affiliation">Associate Professor of Computer Science · Worcester Polytechnic Institute</div>
+        </div>
+        <div class="project-contact">rjwalls@wpi.edu</div>
+      </header>
+
+      <main>
+        {{ content }}
+      </main>
+
+      <footer class="project-footer">
+        <span>Robert J. Walls · Worcester Polytechnic Institute</span>
+        <span>Research project brief</span>
+      </footer>
+    </div>
+  </body>
+</html>
