@@ -25,6 +25,9 @@ Brian Levine](http://people.cs.umass.edu/~brian/).
 
 ### News
 
+ - 12/07/2026: I will serve on the program committee for [USENIX Security 2027](https://www.usenix.org/conference/usenixsecurity27).
+ - 12/03/2026: Our paper "AuthCred: Authenticated Protection of Linux Task Credentials" was accepted to [USENIX Security 2027](https://www.usenix.org/conference/usenixsecurity27).
+ - 11/07/2026: I joined the Embedded and Cross-Layer Security subcommittee for the [2027 Design Automation Conference (DAC)](https://dac.com/2027/program/research-topics).
  - 05/01/2026: Congratulations to Vivek Jagadeesh, Charlie Engler, and Nick Golparvar for receiving WPI's Provost's MQP Award for their Major Qualifying Project. It was a pleasure to advise their work.
  - 05/01/2026: Congratulations to Daniel Reynolds for receiving the CS Ambassador Award.
  - 04/08/2026: Congratulations to Dr. Tongwei Ren for successfully defending his Ph.D. dissertation, "Securing Embedded System through Firmware Analysis and Transformations." It was a privilege to advise his doctoral work.
