@@ -25,6 +25,7 @@ Brian Levine](http://people.cs.umass.edu/~brian/).
 
 ### News
 
+ - 12/14/2026: Congratulations to my undergraduate student Daniel Reynolds on receiving an honorable mention for the Computing Research Association’s 2026–2027 Outstanding Undergraduate Researcher Award.
  - 12/07/2026: I will serve on the program committee for [USENIX Security 2027](https://www.usenix.org/conference/usenixsecurity27).
  - 12/03/2026: Our paper "AuthCred: Authenticated Protection of Linux Task Credentials" was accepted to [USENIX Security 2027](https://www.usenix.org/conference/usenixsecurity27).
  - 11/07/2026: I joined the Embedded and Cross-Layer Security subcommittee for the [2027 Design Automation Conference (DAC)](https://dac.com/2027/program/research-topics).
